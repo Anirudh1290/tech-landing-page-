@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LPU Tech Summit 2025</title>
+    <style>
+        /* Basic Setup */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #00d4ff;
+        }
+
+        /* Hero Section (The big main part) */
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        /* The Call to Action Button */
+        .cta-button {
+            padding: 15px 40px;
+            background-color: #00d4ff;
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            background-color: #fff;
+        }
+
+        /* Features Section (Flexbox Grid) */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px;
+            background-color: #222;
+            flex-wrap: wrap;
+        }
+
+        .feature-card {
+            background: #333;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+            margin: 10px;
+            border: 1px solid #444;
+        }
+
+        .feature-card h3 {
+            color: #00d4ff;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LPU TechSummit</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Speakers</a>
+            <a href="#">Schedule</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Innovate 2025</h1>
+        <p>The Biggest Student Developer Conference</p>
+        <a href="#" class="cta-button">Register Now</a>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3>Web Development</h3>
+            <p>Learn React, Node.js, and modern CSS from industry experts.</p>
+        </div>
+        <div class="feature-card">
+            <h3>AI & Machine Learning</h3>
+            <p>Dive into the world of Python, Neural Networks, and Data Science.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Cloud Computing</h3>
+            <p>Master AWS and Azure deployment strategies for 2026.</p>
+        </div>
+    </div>
+
+</body>
+</html>
